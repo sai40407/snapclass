@@ -1,9 +1,11 @@
+streamlit
+# Utilitites 
 numpy
 pandas
-#face recognintion
-scikit-learn
-#python -m pip install dlib-19.24.99-cp312-cp312-win_amd64.whl
 
+# FACE RECOGNITION
+scikit-learn
+dlib-bin
 git+https://github.com/ageitgey/face_recognition_models
 setuptools<70.0.0
 
@@ -11,7 +13,14 @@ setuptools<70.0.0
 supabase
 bcrypt
 
-segno  # qr generate
-pillow # image preprocessing
 
-streamlit # frontend
+webrtcvad-wheels
+segno
+pillow
+
+
+
+librosa
+resemblyzer
+
+#OV1IyO3RnaLCj3j1
